@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ゆるまな ～ゆるーく学ぶ～</title>
+  <style>
+    :root {
+      --main-color: #ff914d;
+      --bg-color: #fff8f1;
+      --text-color: #333;
+    }
+
+    body {
+      font-family: "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+      background: var(--bg-color);
+      margin: 0;
+      color: var(--text-color);
+      scroll-behavior: smooth;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px 20px;
+      background: white;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    header img {
+      width: 120px;
+      height: auto;
+      display: block;
+      margin: 0 auto 10px;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      color: var(--main-color);
+      margin: 0;
+    }
+
+    .catch {
+      text-align: center;
+      font-size: 1rem;
+      color: #555;
+      margin: 10px 0 30px;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 1.5rem;
+      color: var(--main-color);
+      margin-bottom: 30px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 16px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      opacity: 0;
+      transform: translateY(40px);
+    }
+
+    .card.visible {
+      opacity: 1;
+      transform: translateY(0);
+      transition: all 0.8s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      height: 140px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      margin: 0;
+      color: var(--main-color);
+      font-size: 1.1rem;
+    }
+
+    .sns {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .sns a {
+      display: inline-block;
+      margin: 0 10px;
+      text-decoration: none;
+      color: white;
+      background: var(--main-color);
+      padding: 10px 18px;
+      border-radius: 50px;
+      transition: background 0.2s ease;
+    }
+
+    .sns a:hover {
+      background: #ff7a1a;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 10px;
+      background: white;
+      color: #888;
+      font-size: 0.9rem;
+      margin-top: 40px;
+      box-shadow: 0 -2px 6px rgba(0,0,0,0.05);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="ゆるまな.jpg" alt="ゆるまなロゴ">
+    <h1>ゆるまな ～ゆるーく学ぶ～</h1>
+    <p class="catch">気軽に、楽しく、学びのきっかけを。</p>
+  </header>
+
+  <section>
+    <h2>サービス紹介</h2>
+    <div class="services">
+      <div class="card"><img src="https://source.unsplash.com/featured/?training" alt=""><h3>筋トレ</h3></div>
+      <div class="card"><img src="https://source.unsplash.com/featured/?baseball" alt=""><h3>野球</h3></div>
+      <div class="card"><img src="https://source.unsplash.com/featured/?skateboard" alt=""><h3>スケボー</h3></div>
+      <div class="card"><img src="https://source.unsplash.com/featured/?soccer" alt=""><h3>サッカー</h3></div>
+      <div class="card"><img src="https://source.unsplash.com/featured/?karate" alt=""><h3>空手</h3></div>
+      <div class="card"><img src="https://source.unsplash.com/featured/?rugby" alt=""><h3>ラグビー</h3></div>
+      <div class="card"><img src="https://source.unsplash.com/featured/?arcade" alt=""><h3>ゲーセンのレースゲーム</h3></div>
+      <div class="card"><img src="https://source.unsplash.com/featured/?mahjong" alt=""><h3>麻雀</h3></div>
+      <div class="card"><img src="https://source.unsplash.com/featured/?hanafuda" alt=""><h3>花札</h3></div>
+      <div class="card"><img src="https://source.unsplash.com/featured/?shogi" alt=""><h3>将棋</h3></div>
+      <div class="card"><img src="https://source.unsplash.com/featured/?cooking" alt=""><h3>料理</h3></div>
+      <div class="card"><img src="https://source.unsplash.com/featured/?singing" alt=""><h3>歌い方(カラオケ用)</h3></div>
+      <div class="card"><img src="https://source.unsplash.com/featured/?vocal" alt=""><h3>歌い方(表現力重視)</h3></div>
+      <div class="card"><img src="https://source.unsplash.com/featured/?makeup" alt=""><h3>メイク</h3></div>
+      <div class="card"><img src="https://source.unsplash.com/featured/?computer" alt=""><h3>自作PC組み立て</h3></div>
+      <div class="card"><img src="https://source.unsplash.com/featured/?online-shopping" alt=""><h3>メルカリの使い方</h3></div>
+      <div class="card"><img src="https://source.unsplash.com/featured/?bookkeeping" alt=""><h3>簿記</h3></div>
+      <div class="card"><img src="https://source.unsplash.com/featured/?mens-hair" alt=""><h3>メンズヘアセット</h3></div>
+      <div class="card"><img src="https://source.unsplash.com/featured/?ramen" alt=""><h3>二郎ラーメン行き方(同行)</h3></div>
+      <div class="card"><img src="https://source.unsplash.com/featured/?billiards" alt=""><h3>ビリヤード</h3></div>
+      <div class="card"><img src="https://source.unsplash.com/featured/?concert" alt=""><h3>Eveのライブのノリ方</h3></div>
+      <div class="card"><img src="https://source.unsplash.com/featured/?photography" alt=""><h3>スマホカメラの撮り方</h3></div>
+      <div class="card"><img src="https://source.unsplash.com/featured/?tea" alt=""><h3>茶道</h3></div>
+      <div class="card"><img src="https://source.unsplash.com/featured/?homecooking" alt=""><h3>自炊メニュー</h3></div>
+      <div class="card"><img src="https://source.unsplash.com/featured/?soccer-europe" alt=""><h3>欧米サッカーのリーグ・チーム解説</h3></div>
+      <div class="card"><img src="https://source.unsplash.com/featured/?fashion" alt=""><h3>コーディネート(ノームコア)</h3></div>
+    </div>
+  </section>
+
+  <section class="sns">
+    <h2>SNSでつながろう</h2>
+    <a href="#" target="_blank">X (旧Twitter)</a>
+    <a href="#" target="_blank">Instagram</a>
+    <a href="#" target="_blank">YouTube</a>
+  </section>
+
+  <footer>
+    © <span id="year"></span> ゆるまな ～ゆるーく学ぶ～ All rights reserved.
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // スクロールでカードをふんわり表示
+    const cards = document.querySelectorAll('.card');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    cards.forEach(card => observer.observe(card));
+  </script>
+</body>
+</html>
